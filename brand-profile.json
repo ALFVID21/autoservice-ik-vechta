@@ -1,0 +1,116 @@
+{
+  "name": "Auto Service I.K.",
+  "name_voll": "Auto Service I.K. · Inh. Emirxan Korkmaz",
+  "slug": "auto-service-ik",
+  "kurzname": "autoservice-ik",
+  "rechtsform": {
+    "value": "Einzelunternehmen / Kfz-Meisterbetrieb",
+    "inhaber": "Emirxan Korkmaz",
+    "quelle": "autoservice-ik.de Impressum + Innungsliste Vechta"
+  },
+  "kontakt": {
+    "adresse": { "value": "Osloer Str. 15", "quelle": "autoservice-ik.de + Innungsliste" },
+    "plz": { "value": "49377", "quelle": "autoservice-ik.de" },
+    "stadt": { "value": "Vechta", "quelle": "autoservice-ik.de" },
+    "telefon": { "value": "+49 4441 917443", "quelle": "autoservice-ik.de + Innungsliste" },
+    "fax": { "value": "+49 4441 917449", "quelle": "Innungsliste Vechta" },
+    "email_haupt": { "value": "info@autoservice-ik.de", "quelle": "autoservice-ik.de" },
+    "email_alt": { "value": "korkmaz.ilhan@gmx.de", "quelle": "Innungsliste Vechta" },
+    "geo": { "lat": 52.7224, "lon": 8.2954, "quelle": "Geschätzt aus Adresse Osloer Str. 15 49377 Vechta" },
+    "oeffnungszeiten": {
+      "value": { "Mo-Fr": "08:00–17:00" },
+      "quelle": "autoservice-ik.de Footer"
+    },
+    "websites_existing": [
+      "https://www.autoservice-ik.de/"
+    ],
+    "website_tech": "Telekom Homepagedesigner / cm4all (Baukasten-CMS)"
+  },
+  "branding": {
+    "akzentfarbe": "#0446F1",
+    "akzentfarbe_quelle": "Default — bestehende Site hat keine starke Markenfarbe",
+    "tonalitaet": "sie",
+    "tonalitaet_quelle": "Site verwendet 'Sie'",
+    "slogans": [
+      "Die Profis für Ihr Auto",
+      "Die Alternative zur Vertragswerkstatt",
+      "Wir lassen Sie nicht im Regen stehen"
+    ],
+    "slogan_quelle": "autoservice-ik.de Header (direkt zitiert)"
+  },
+  "inhalt": {
+    "leistungen_haupt": [
+      { "leistung": "Reparaturen", "quelle": "autoservice-ik.de Leistungen-Submenü" },
+      { "leistung": "TÜV & AU", "quelle": "autoservice-ik.de" },
+      { "leistung": "Reifenservice", "quelle": "autoservice-ik.de" },
+      { "leistung": "Auspuff-Service", "quelle": "autoservice-ik.de" },
+      { "leistung": "Bremsen-Service", "quelle": "autoservice-ik.de" },
+      { "leistung": "Umrüstungen", "quelle": "autoservice-ik.de Home-Text 'professionelle Umrüstungen und Reparaturen'" },
+      { "leistung": "Diagnose", "quelle": "autoservice-ik.de 3-Schritt-Prozess" }
+    ],
+    "team": [
+      { "name": "Emirxan Korkmaz", "rolle": "Inhaber", "quelle": "Innungsliste Vechta" }
+    ],
+    "ueber_uns_quellen": [
+      "Site-Zitat: 'Seit vielen Jahren überzeugen wir unsere Kunden mit professionellen Umrüstungen und Reparaturen.'",
+      "Site-Zitat: 'Dazu tragen unsere langjährige Erfahrung sowie modernste Werkstatttechnologie bei.'",
+      "Site-Zitat: 'Als modernes Dienstleistungsunternehmen steht guter Service für uns ganz oben!'",
+      "Site-Zitat: 'Wir betreuen Sie von Anfang an und lassen Sie nicht im Regen stehen.'",
+      "Site-Zitat: 'Mit unserem erfahrenen Werkstatt-Team sind wir in der Lage, komplexe Arbeiten an Ihrem KFZ wie auch kleine Reparaturarbeiten zeitnah und professionell zu erledigen.'",
+      "Innungsmitglied (Innung Vechta)"
+    ]
+  },
+  "social_proof": {
+    "rating": null,
+    "review_anzahl": null,
+    "rating_quelle": "Keine öffentlich aggregierten Bewertungen mit Sternen gefunden",
+    "highlight_reviews": [
+      {
+        "text": "Sehr gute Leistungen, uneingeschränkt empfehlenswert.",
+        "quelle": "werkstars.de",
+        "autor": "werkstars.de Eintrag"
+      }
+    ]
+  },
+  "bilder": {
+    "eigene_extern": [
+      { "url": "https://www.autoservice-ik.de/.cm4all/uproc.php/0/.Korkmaz_Werkstatt__2.jpg/picture-1500", "verwendung": "Hero-Visual (extern eingebunden)" },
+      { "url": "https://www.autoservice-ik.de/.cm4all/uproc.php/0/.Korkmaz_Werkstatt__27.jpg/picture-1500", "verwendung": "Über-uns" },
+      { "url": "https://www.autoservice-ik.de/.cm4all/uproc.php/0/.Korkmaz_Werkstatt__45.jpg/picture-1500", "verwendung": "Bento Reparatur" }
+    ],
+    "fallback_standard_pool": [
+      { "datei": "außen1.webp", "verwendung": "Hero-Fallback falls extern nicht ladbar" },
+      { "datei": "Mechaniker1_masked.webp", "verwendung": "über-uns Fallback" },
+      { "datei": "hu1.webp", "verwendung": "Bento TÜV/AU" },
+      { "datei": "bremsen1.webp", "verwendung": "Bento Bremsen" },
+      { "datei": "reifen1.webp", "verwendung": "Bento Reifen" },
+      { "datei": "innen1.webp", "verwendung": "Bento Auspuff" }
+    ],
+    "verwendung": "Versuche extern verlinkte echte Werkstatt-Fotos. Wenn Browser sie laden kann (was nicht garantiert ist — die Site blockt Bots, aber Browser-Anfragen funktionieren oft), zeigt es authentische Werkstatt-Bilder. Sonst Fallback Standard-Pool."
+  },
+  "todos": [
+    "Browser-Test: Werden die externen Korkmaz_Werkstatt__*.jpg-Bilder von autoservice-ik.de in der Vercel-Demo geladen? (Browser-Anfragen können anders behandelt werden als Bot-Anfragen)",
+    "Foto von Emirxan Korkmaz für Über-uns-Bereich",
+    "Verifizieren: Wie viele Mitarbeiter hat Auto Service IK? ('Werkstatt-Team' impliziert mehrere)",
+    "Verifizieren: Gründungsjahr? ('Seit vielen Jahren' ist nicht spezifisch)",
+    "Akzentfarbe: gibt es eine Markenfarbe-Präferenz?",
+    "Spezialisierungen abklären: 'Umrüstungen' wird auf der Site genannt — auf welche Art? (LPG/CNG, Tuning, Behindertengerecht?)",
+    "Profil­bild­strategie: WhatsApp-Bilder durch professionelle Fotos ersetzen wäre ein klares Upgrade"
+  ],
+  "quellen_konsultiert": [
+    "autoservice-ik.de (Home, Leistungen-Subseiten — vollständig erreicht)",
+    "Innungsliste Vechta (kfz-innung-vechta.de)",
+    "werkstars.de (Bewertung)",
+    "Branchenbücher (Locale, dialo, autofahrerseite)"
+  ],
+  "lead_kontext": {
+    "score": 67,
+    "site_status": "modern",
+    "site_status_begruendung": "Site existiert mit HTTPS und ist mobile-friendly (Telekom Homepagedesigner ist responsive). Aber: Sehr wenig Inhalt, sehr wenig Story, WhatsApp-Bilder als Hauptbilder. Der Pitch ist nicht 'Sie sind unsichtbar' (sind sie nicht), sondern 'Sie könnten sehr viel mehr aus Ihrer Marke machen — Ihre Site sieht wie eine Visitenkarte aus, sie könnte ein Verkaufstool sein'."
+  },
+  "pitch_strategy": {
+    "primary": "Site-Upgrade von Baukasten zu Bespoke. Konkrete Vorteile: schnellere Ladezeit, eigene Domain-Hoheit, mehr Speicherplatz für Inhalt, professionelle Fotostrategie statt WhatsApp-Schnappschüsse, klare Story über Werkstatt-Geschichte und Inhaber.",
+    "differentiator": "Slogan 'Alternative zur Vertragswerkstatt' ist stark — bei IK aber versteckt. Auf unserer Demo wird er Hero-Anker.",
+    "weakness_to_fix": "Site ist auf Telekom Homepagedesigner gehostet — keine SEO-Optimierung möglich, keine eigene Lighthouse-Performance-Kontrolle, keine Analytics-Tiefe."
+  }
+}
